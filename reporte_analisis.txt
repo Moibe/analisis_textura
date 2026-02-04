@@ -1,0 +1,83 @@
+=== REPORTE DE ANÁLISIS DE TEXTURA ===
+
+Video analizado: masktest.mp4
+Total de frames con rostros detectados: 68
+
+Frame	Rostro		Homogeneidad	Contraste	Clasificación
+-----------------------------------------------------------------
+20	Rostro1		0.251		57.806		HUMANO
+21	Rostro1		0.253		58.847		HUMANO
+22	Rostro1		0.264		41.968		HUMANO
+24	Rostro1		0.296		33.082		HUMANO
+37	Rostro1		0.306		43.242		HUMANO
+38	Rostro1		0.291		49.362		HUMANO
+39	Rostro1		0.288		45.128		HUMANO
+40	Rostro1		0.258		50.801		HUMANO
+41	Rostro1		0.258		50.861		HUMANO
+42	Rostro1		0.252		52.807		HUMANO
+43	Rostro1		0.272		57.419		HUMANO
+44	Rostro1		0.272		57.419		HUMANO
+45	Rostro1		0.247		64.816		HUMANO
+46	Rostro1		0.250		66.396		HUMANO
+47	Rostro1		0.252		69.216		HUMANO
+48	Rostro1		0.244		70.986		HUMANO
+49	Rostro1		0.252		75.032		HUMANO
+50	Rostro1		0.245		80.588		HUMANO
+51	Rostro1		0.239		84.266		HUMANO
+52	Rostro1		0.256		90.210		HUMANO
+53	Rostro1		0.239		113.501		HUMANO
+60	Rostro1		0.213		123.625		HUMANO
+61	Rostro1		0.220		124.645		HUMANO
+62	Rostro1		0.217		114.480		HUMANO
+63	Rostro1		0.217		114.480		HUMANO
+64	Rostro1		0.217		114.480		HUMANO
+65	Rostro1		0.242		98.548		HUMANO
+67	Rostro1		0.224		91.194		HUMANO
+68	Rostro1		0.223		89.991		HUMANO
+69	Rostro1		0.223		84.863		HUMANO
+70	Rostro1		0.221		100.141		HUMANO
+71	Rostro1		0.219		103.393		HUMANO
+72	Rostro1		0.245		74.337		HUMANO
+75	Rostro1		0.298		56.485		HUMANO
+76	Rostro1		0.285		57.446		HUMANO
+78	Rostro1		0.317		71.238		HUMANO
+79	Rostro1		0.290		53.483		HUMANO
+80	Rostro2		0.298		33.085		HUMANO
+80	Rostro1		0.254		60.419		HUMANO
+81	Rostro2		0.299		32.065		HUMANO
+81	Rostro1		0.252		61.237		HUMANO
+82	Rostro1		0.276		54.763		HUMANO
+83	Rostro1		0.297		52.950		HUMANO
+84	Rostro1		0.300		42.662		HUMANO
+85	Rostro1		0.299		42.510		HUMANO
+144	Rostro1		0.208		112.465		HUMANO
+145	Rostro1		0.206		111.833		HUMANO
+146	Rostro1		0.230		101.059		HUMANO
+148	Rostro1		0.218		112.514		HUMANO
+149	Rostro1		0.209		112.116		HUMANO
+150	Rostro1		0.209		112.116		HUMANO
+151	Rostro1		0.289		114.121		HUMANO
+152	Rostro1		0.245		110.011		HUMANO
+153	Rostro1		0.233		100.869		HUMANO
+154	Rostro1		0.225		94.017		HUMANO
+155	Rostro1		0.223		93.887		HUMANO
+156	Rostro1		0.223		93.887		HUMANO
+158	Rostro2		0.182		168.091		HUMANO
+160	Rostro3		0.076		486.991		HUMANO
+160	Rostro1		0.140		183.547		HUMANO
+161	Rostro3		0.085		451.444		HUMANO
+162	Rostro3		0.070		529.424		HUMANO
+163	Rostro3		0.067		531.298		HUMANO
+164	Rostro2		0.139		93.378		HUMANO
+164	Rostro3		0.101		393.542		HUMANO
+165	Rostro2		0.149		92.296		HUMANO
+165	Rostro3		0.089		391.742		HUMANO
+166	Rostro3		0.081		544.441		HUMANO
+
+=== ESTADÍSTICAS ===
+Frames clasificados como MÁSCARA: 0
+Frames clasificados como HUMANO: 68
+Homogeneidad promedio: 0.228
+Homogeneidad mín/máx: 0.067 / 0.317
+Contraste promedio: 122.079
+Contraste mín/máx: 32.065 / 544.441
